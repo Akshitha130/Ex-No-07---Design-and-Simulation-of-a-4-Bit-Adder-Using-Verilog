@@ -106,8 +106,6 @@ endmodule
 
 
 
-<img width="1841" height="985" alt="Screenshot 2026-11-27 160515" src="https://github.com/user-attachments/assets/c94f7468-1e0e-445d-8dc3-c5f3301b9fab" />
-
 
 
 
